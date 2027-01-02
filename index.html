@@ -8,6 +8,7 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+html { font-size: 13.5px; }
 body { font-family: 'Inter', sans-serif; }
 </style>
 </head>
@@ -16,24 +17,24 @@ body { font-family: 'Inter', sans-serif; }
 <!-- Navigation Bar -->
 <nav class="fixed w-full z-50 bg-slate-950/80 backdrop-blur-lg border-b border-slate-800 transition-all duration-300">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-20">
+<div class="flex justify-between items-center h-16">
 <!-- Company Brand -->
-<a href="https://etoiletredas-arch.github.io/Etoiletredas/#home" class="flex-shrink-0 flex items-center gap-4 cursor-pointer">
-<div class="w-16 h-16 rounded overflow-hidden flex items-center justify-center">
+<a href="https://etoiletredas-arch.github.io/Etoiletredas/#home" class="flex-shrink-0 flex items-center gap-3 cursor-pointer">
+<div class="w-12 h-12 rounded overflow-hidden flex items-center justify-center">
 <img src="company-logo.png" alt="Etoile tredas Logo" class="w-full h-full object-contain" onerror="this.src='https://placehold.co/150x150/1e293b/ffffff?text=ET'">
 </div>
 <div>
-<span class="font-extrabold text-2xl tracking-tight text-white leading-none block">Etoile tredas</span>
+<span class="font-extrabold text-xl tracking-tight text-white leading-none block">Etoile tredas</span>
 </div>
 </a>
 
 <!-- Desktop Menu -->
-<div class="hidden md:flex space-x-8 items-center">
+<div class="hidden md:flex space-x-7 items-center">
 <a href="#home" class="text-slate-400 hover:text-indigo-400 font-medium transition-colors">Home</a>
 <a href="#about" class="text-slate-400 hover:text-indigo-400 font-medium transition-colors">About Us</a>
 <a href="#services" class="text-slate-400 hover:text-indigo-400 font-medium transition-colors">Services</a>
 <a href="#products" class="text-slate-400 hover:text-indigo-400 font-medium transition-colors">Products</a>
-<a href="contact.html" class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2.5 rounded-lg font-semibold transition-all shadow-lg shadow-indigo-500/20">
+<a href="contact.html" class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-lg font-semibold transition-all shadow-lg shadow-indigo-500/20">
 Contact Us
 </a>
 </div>
@@ -42,32 +43,32 @@ Contact Us
 </nav>
 
 <!-- Hero Section -->
-<header id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex flex-col items-center justify-center text-center">
+<header id="home" class="relative pt-24 pb-14 lg:pt-32 lg:pb-20 overflow-hidden flex flex-col items-center justify-center text-center">
 <!-- Abstract Background Glowing Orbs -->
 <div class="absolute inset-0 overflow-hidden pointer-events-none">
-<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] rounded-full bg-indigo-600/20 blur-[120px]"></div>
-<div class="absolute -bottom-1/4 right-0 w-[600px] h-[600px] rounded-full bg-blue-600/10 blur-[100px]"></div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[420px] rounded-full bg-indigo-600/20 blur-[120px]"></div>
+<div class="absolute -bottom-1/4 right-0 w-[500px] h-[500px] rounded-full bg-blue-600/10 blur-[100px]"></div>
 </div>
 
 <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col items-center">
-<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 text-indigo-400 text-sm font-semibold mb-8 border border-slate-800 shadow-xl">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 text-indigo-400 text-sm font-semibold mb-6 border border-slate-800 shadow-xl">
 <span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span>
 Mobile Apps &bull; Websites &bull; Desktop Software
 </div>
 
-<h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
+<h1 class="text-3xl md:text-5xl font-extrabold text-white leading-tight tracking-tight mb-5">
 Building Custom Apps &amp; Websites for <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-indigo-400">Every Industry</span>
 </h1>
 
-<p class="text-lg md:text-xl text-slate-400 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
+<p class="text-base md:text-lg text-slate-400 mb-8 max-w-3xl mx-auto font-light leading-relaxed">
 Etoile tredas is a full-service digital development studio. Whether you need an Android/iOS app, a modern business website, a web portal, or Windows desktop software—we engineer tailored solutions for any field or business goal.
 </p>
 
 <div class="flex flex-wrap justify-center gap-4">
-<a href="contact.html" class="bg-indigo-600 hover:bg-indigo-500 text-white px-8 py-3.5 rounded-lg font-semibold transition-all shadow-lg shadow-indigo-500/25 hover:-translate-y-1">
+<a href="contact.html" class="bg-indigo-600 hover:bg-indigo-500 text-white px-7 py-3 rounded-lg font-semibold transition-all shadow-lg shadow-indigo-500/25 hover:-translate-y-1">
 Start Your Project
 </a>
-<a href="#products" class="bg-slate-800 hover:bg-slate-700 text-white px-8 py-3.5 rounded-lg font-semibold transition-all border border-slate-700 hover:border-slate-600">
+<a href="#products" class="bg-slate-800 hover:bg-slate-700 text-white px-7 py-3 rounded-lg font-semibold transition-all border border-slate-700 hover:border-slate-600">
 Explore Our Work
 </a>
 </div>
@@ -75,28 +76,28 @@ Explore Our Work
 </header>
 
 <!-- About Us Section -->
-<section id="about" class="py-24 bg-slate-900 border-y border-slate-800">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-4xl">
-<h2 class="text-3xl md:text-4xl font-bold text-white mb-6">About Etoile tredas</h2>
-<div class="w-16 h-1 bg-indigo-500 mx-auto mb-8 rounded-full"></div>
-<p class="text-lg text-slate-400 leading-relaxed">
+<section id="about" class="py-14 bg-slate-900 border-y border-slate-800">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-2xl md:text-3xl font-bold text-white mb-4">About Etoile tredas</h2>
+<div class="w-14 h-1 bg-indigo-500 mx-auto mb-6 rounded-full"></div>
+<p class="text-base text-slate-400 leading-relaxed">
 At Etoile tredas, we turn ideas into fast, reliable, and scalable digital products. As a versatile software development studio, we build end-to-end mobile applications, responsive websites, e-commerce platforms, and desktop software across every sector—from retail, logistics, and education to healthcare, security, and enterprise automation. Whatever your domain, we design and engineer technology tailored to your exact workflow.
 </p>
 </div>
 </section>
 
 <!-- Services & Industries Section -->
-<section id="services" class="py-24 relative border-b border-slate-800">
+<section id="services" class="py-16 relative border-b border-slate-800">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-3xl mx-auto mb-16">
-<h2 class="text-3xl md:text-4xl font-bold text-white mb-4">What We Build</h2>
-<p class="text-lg text-slate-400">End-to-end digital solutions crafted for businesses, startups, and organizations across all fields.</p>
+<div class="text-center max-w-3xl mx-auto mb-10">
+<h2 class="text-2xl md:text-3xl font-bold text-white mb-3">What We Build</h2>
+<p class="text-base text-slate-400">End-to-end digital solutions crafted for businesses, startups, and organizations across all fields.</p>
 </div>
 
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
 <!-- Service 1 -->
-<div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-indigo-500/50 transition-all">
-<div class="w-12 h-12 bg-indigo-500/10 rounded-xl flex items-center justify-center mb-5 text-indigo-400 border border-indigo-500/20">
+<div class="bg-slate-900 rounded-2xl p-5 border border-slate-800 hover:border-indigo-500/50 transition-all">
+<div class="w-11 h-11 bg-indigo-500/10 rounded-xl flex items-center justify-center mb-4 text-indigo-400 border border-indigo-500/20">
 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
 </div>
 <h3 class="text-lg font-bold text-white mb-2">Mobile Applications</h3>
@@ -104,8 +105,8 @@ At Etoile tredas, we turn ideas into fast, reliable, and scalable digital produc
 </div>
 
 <!-- Service 2 -->
-<div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-blue-500/50 transition-all">
-<div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-5 text-blue-400 border border-blue-500/20">
+<div class="bg-slate-900 rounded-2xl p-5 border border-slate-800 hover:border-blue-500/50 transition-all">
+<div class="w-11 h-11 bg-blue-500/10 rounded-xl flex items-center justify-center mb-4 text-blue-400 border border-blue-500/20">
 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"></path></svg>
 </div>
 <h3 class="text-lg font-bold text-white mb-2">Websites &amp; Web Apps</h3>
@@ -113,8 +114,8 @@ At Etoile tredas, we turn ideas into fast, reliable, and scalable digital produc
 </div>
 
 <!-- Service 3 -->
-<div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-emerald-500/50 transition-all">
-<div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-5 text-emerald-400 border border-emerald-500/20">
+<div class="bg-slate-900 rounded-2xl p-5 border border-slate-800 hover:border-emerald-500/50 transition-all">
+<div class="w-11 h-11 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-4 text-emerald-400 border border-emerald-500/20">
 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
 </div>
 <h3 class="text-lg font-bold text-white mb-2">Desktop Software</h3>
@@ -122,8 +123,8 @@ At Etoile tredas, we turn ideas into fast, reliable, and scalable digital produc
 </div>
 
 <!-- Service 4 -->
-<div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-purple-500/50 transition-all">
-<div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mb-5 text-purple-400 border border-purple-500/20">
+<div class="bg-slate-900 rounded-2xl p-5 border border-slate-800 hover:border-purple-500/50 transition-all">
+<div class="w-11 h-11 bg-purple-500/10 rounded-xl flex items-center justify-center mb-4 text-purple-400 border border-purple-500/20">
 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
 </div>
 <h3 class="text-lg font-bold text-white mb-2">Custom Business Tech</h3>
@@ -132,50 +133,50 @@ At Etoile tredas, we turn ideas into fast, reliable, and scalable digital produc
 </div>
 
 <!-- Industries Served Strip -->
-<div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 text-center">
-<p class="text-xs uppercase tracking-widest text-indigo-400 font-semibold mb-4">Industries &amp; Domains We Serve</p>
-<div class="flex flex-wrap justify-center gap-2.5 text-sm">
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">E-Commerce &amp; Retail</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Healthcare &amp; Clinics</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Education &amp; Coaching</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Logistics &amp; Delivery</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Security &amp; Societies</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Food &amp; Hospitality</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Finance &amp; Billing</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Real Estate</span>
-<span class="px-3.5 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Startups &amp; Custom Ideas</span>
+<div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 text-center">
+<p class="text-xs uppercase tracking-widest text-indigo-400 font-semibold mb-3">Industries &amp; Domains We Serve</p>
+<div class="flex flex-wrap justify-center gap-2 text-xs">
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">E-Commerce &amp; Retail</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Healthcare &amp; Clinics</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Education &amp; Coaching</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Logistics &amp; Delivery</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Security &amp; Societies</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Food &amp; Hospitality</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Finance &amp; Billing</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Real Estate</span>
+<span class="px-3 py-1.5 rounded-full bg-slate-800 text-slate-200 border border-slate-700">Startups &amp; Custom Ideas</span>
 </div>
 </div>
 </div>
 </section>
 
 <!-- Our Products Section -->
-<section id="products" class="py-24 relative">
+<section id="products" class="py-16 relative">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-3xl mx-auto mb-16">
-<h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Our Products</h2>
-<p class="text-lg text-slate-400">Explore live applications and platforms engineered by Etoile tredas.</p>
+<div class="text-center max-w-3xl mx-auto mb-10">
+<h2 class="text-2xl md:text-3xl font-bold text-white mb-3">Our Products</h2>
+<p class="text-base text-slate-400">Explore live applications and platforms engineered by Etoile tredas.</p>
 </div>
 
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
 <!-- GateZentry App -->
-<div class="bg-slate-900 rounded-2xl p-8 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-800/50 transition-all flex flex-col h-full group">
-<div class="flex items-start justify-between mb-6">
-<div class="w-16 h-16 rounded-2xl flex-shrink-0 overflow-hidden bg-white">
+<div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-800/50 transition-all flex flex-col h-full group">
+<div class="flex items-start justify-between mb-4">
+<div class="w-14 h-14 rounded-2xl flex-shrink-0 overflow-hidden bg-white">
 <img src="gatzentry.png" alt="GateZentry Logo" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/150x150/8B0000/FFFFFF?text=GZ'">
 </div>
 </div>
-<h3 class="text-2xl font-bold text-white mb-1">GateZentry</h3>
-<span class="text-indigo-400 text-sm font-medium mb-4 block">Society &amp; Gate Entry Management</span>
+<h3 class="text-xl font-bold text-white mb-1">GateZentry</h3>
+<span class="text-indigo-400 text-sm font-medium mb-3 block">Society &amp; Gate Entry Management</span>
 
-<p class="text-slate-400 leading-relaxed mb-8 flex-grow">
+<p class="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
 A comprehensive digital gate pass system. Streamline visitor management with instant QR code scanning, receive real-time alerts, and manage entry logs effortlessly.
 </p>
 
 <!-- Google Play Button -->
-<a href="https://play.google.com/store/apps/details?id=com.etoiletredas.gatezentry&amp;pcampaignid=web_share" target="_blank" class="inline-flex items-center justify-center w-full sm:w-max px-5 py-2.5 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-zinc-700">
-<svg class="w-6 h-6 mr-3" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<a href="https://play.google.com/store/apps/details?id=com.etoiletredas.gatezentry&amp;pcampaignid=web_share" target="_blank" class="inline-flex items-center justify-center w-full sm:w-max px-4 py-2 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-zinc-700">
+<svg class="w-5 h-5 mr-2.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M17.8422 13.9056L5.03159 21.3653C4.19532 21.8524 3.0905 21.2405 3.0905 20.2608V3.73909C3.0905 2.7594 4.19532 2.14748 5.03159 2.63465L17.8422 10.0943C18.7291 10.6111 18.7291 11.8888 17.8422 12.4056V13.9056Z" fill="#00E3FF"/>
 <path d="M17.8422 13.9056L5.03159 21.3653C4.19532 21.8524 3.0905 21.2405 3.0905 20.2608V12L17.8422 13.9056Z" fill="#FF9C00"/>
 <path d="M3.0905 12L17.8422 10.0943C18.7291 10.6111 18.7291 11.8888 17.8422 12.4056L3.0905 14.3113V12Z" fill="#FF3A44"/>
@@ -183,28 +184,28 @@ A comprehensive digital gate pass system. Streamline visitor management with ins
 </svg>
 <div class="text-left flex flex-col justify-center">
 <span class="text-[9px] uppercase font-semibold leading-none mb-0.5 text-gray-400">GET IT ON</span>
-<span class="text-[15px] font-semibold leading-none font-sans tracking-tight">Google Play</span>
+<span class="text-[14px] font-semibold leading-none font-sans tracking-tight">Google Play</span>
 </div>
 </a>
 </div>
 
 <!-- Lifeline Alert App -->
-<div class="bg-slate-900 rounded-2xl p-8 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-800/50 transition-all flex flex-col h-full group">
-<div class="flex items-start justify-between mb-6">
-<div class="w-16 h-16 rounded-2xl flex-shrink-0 overflow-hidden bg-white">
+<div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-800/50 transition-all flex flex-col h-full group">
+<div class="flex items-start justify-between mb-4">
+<div class="w-14 h-14 rounded-2xl flex-shrink-0 overflow-hidden bg-white">
 <img src="Lifeline-logo.png" alt="Lifeline Alert Logo" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/150x150/1e3a8a/FFFFFF?text=LA'">
 </div>
 </div>
-<h3 class="text-2xl font-bold text-white mb-1">Lifeline Alert</h3>
-<span class="text-blue-400 text-sm font-medium mb-4 block">Family Safety Application</span>
+<h3 class="text-xl font-bold text-white mb-1">Lifeline Alert</h3>
+<span class="text-blue-400 text-sm font-medium mb-3 block">Family Safety Application</span>
 
-<p class="text-slate-400 leading-relaxed mb-8 flex-grow">
+<p class="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
 Your trusted companion for personal safety. Features real-time location sharing, instant SOS SMS notifications, and reliable emergency alerts to keep your family safe.
 </p>
 
 <!-- Google Play Button -->
-<a href="https://play.google.com/store/apps/details?id=com.lifeline.alert&amp;pcampaignid=web_share" target="_blank" class="inline-flex items-center justify-center w-full sm:w-max px-5 py-2.5 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-zinc-700">
-<svg class="w-6 h-6 mr-3" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<a href="https://play.google.com/store/apps/details?id=com.lifeline.alert&amp;pcampaignid=web_share" target="_blank" class="inline-flex items-center justify-center w-full sm:w-max px-4 py-2 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-zinc-700">
+<svg class="w-5 h-5 mr-2.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M17.8422 13.9056L5.03159 21.3653C4.19532 21.8524 3.0905 21.2405 3.0905 20.2608V3.73909C3.0905 2.7594 4.19532 2.14748 5.03159 2.63465L17.8422 10.0943C18.7291 10.6111 18.7291 11.8888 17.8422 12.4056V13.9056Z" fill="#00E3FF"/>
 <path d="M17.8422 13.9056L5.03159 21.3653C4.19532 21.8524 3.0905 21.2405 3.0905 20.2608V12L17.8422 13.9056Z" fill="#FF9C00"/>
 <path d="M3.0905 12L17.8422 10.0943C18.7291 10.6111 18.7291 11.8888 17.8422 12.4056L3.0905 14.3113V12Z" fill="#FF3A44"/>
@@ -212,45 +213,45 @@ Your trusted companion for personal safety. Features real-time location sharing,
 </svg>
 <div class="text-left flex flex-col justify-center">
 <span class="text-[9px] uppercase font-semibold leading-none mb-0.5 text-gray-400">GET IT ON</span>
-<span class="text-[15px] font-semibold leading-none font-sans tracking-tight">Google Play</span>
+<span class="text-[14px] font-semibold leading-none font-sans tracking-tight">Google Play</span>
 </div>
 </a>
 </div>
 
 <!-- Bazaar Pulse App (PC + Android Coming Soon) -->
-<div class="bg-slate-900 rounded-2xl p-8 border border-slate-800 hover:border-emerald-500/50 hover:bg-slate-800/50 transition-all flex flex-col h-full group">
-<div class="flex items-start justify-between mb-6">
-<div class="w-16 h-16 rounded-2xl flex-shrink-0 overflow-hidden bg-white">
+<div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-emerald-500/50 hover:bg-slate-800/50 transition-all flex flex-col h-full group">
+<div class="flex items-start justify-between mb-4">
+<div class="w-14 h-14 rounded-2xl flex-shrink-0 overflow-hidden bg-white">
 <img src="bazaarpulse_logo.png" alt="Bazaar Pulse Logo" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/150x150/0284c7/FFFFFF?text=BP'">
 </div>
-<span class="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[11px] font-semibold uppercase tracking-wide">
+<span class="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[10px] font-semibold uppercase tracking-wide">
 Windows PC &amp; Android
 </span>
 </div>
-<h3 class="text-2xl font-bold text-white mb-1">Bazaar Pulse</h3>
-<span class="text-emerald-400 text-sm font-medium mb-4 block">Merchant Desktop &amp; Mobile App</span>
+<h3 class="text-xl font-bold text-white mb-1">Bazaar Pulse</h3>
+<span class="text-emerald-400 text-sm font-medium mb-3 block">Merchant Desktop &amp; Mobile App</span>
 
-<p class="text-slate-400 leading-relaxed mb-8 flex-grow">
+<p class="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
 Manage your grocery store directly from your Windows PC or mobile. Handle orders, update products, track deliveries, and control your merchant dashboard effortlessly.
 </p>
 
 <!-- Download Buttons -->
-<div class="flex flex-col gap-3">
-<div class="flex flex-wrap gap-3">
+<div class="flex flex-col gap-2.5">
+<div class="flex flex-wrap gap-2.5">
 <!-- Windows PC Direct Download Button -->
-<a href="https://github.com/etoiletredas-arch/Etoiletredas/releases/download/v1.0.0/BazaarPulse_Merchant.exe" class="inline-flex items-center justify-center w-full sm:w-max px-5 py-2.5 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-emerald-500/50">
-<svg class="w-6 h-6 mr-3 text-sky-400" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+<a href="https://github.com/etoiletredas-arch/Etoiletredas/releases/download/v1.0.0/BazaarPulse_Merchant.exe" class="inline-flex items-center justify-center w-full sm:w-max px-4 py-2 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-emerald-500/50">
+<svg class="w-5 h-5 mr-2.5 text-sky-400" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
 <path d="M3 5.5L10.5 4.4V11.3H3V5.5ZM11.5 4.25L21 3V11.3H11.5V4.25ZM3 12.3H10.5V19.2L3 18.1V12.3ZM11.5 12.3H21V20.6L11.5 19.35V12.3Z"/>
 </svg>
 <div class="text-left flex flex-col justify-center">
 <span class="text-[9px] uppercase font-semibold leading-none mb-0.5 text-gray-400">DOWNLOAD FOR</span>
-<span class="text-[15px] font-semibold leading-none font-sans tracking-tight">Windows PC (.exe)</span>
+<span class="text-[14px] font-semibold leading-none font-sans tracking-tight">Windows PC (.exe)</span>
 </div>
 </a>
 
 <!-- Google Play Coming Soon Button -->
-<a href="#" onclick="alert('BazaarPulse is Coming Soon to Google Play!'); return false;" class="inline-flex items-center justify-center w-full sm:w-max px-5 py-2.5 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-zinc-700">
-<svg class="w-6 h-6 mr-3" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<a href="#" onclick="alert('BazaarPulse is Coming Soon to Google Play!'); return false;" class="inline-flex items-center justify-center w-full sm:w-max px-4 py-2 bg-black hover:bg-zinc-900 text-white rounded-xl transition-all border border-zinc-800 group-hover:border-zinc-700">
+<svg class="w-5 h-5 mr-2.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M17.8422 13.9056L5.03159 21.3653C4.19532 21.8524 3.0905 21.2405 3.0905 20.2608V3.73909C3.0905 2.7594 4.19532 2.14748 5.03159 2.63465L17.8422 10.0943C18.7291 10.6111 18.7291 11.8888 17.8422 12.4056V13.9056Z" fill="#00E3FF"/>
 <path d="M17.8422 13.9056L5.03159 21.3653C4.19532 21.8524 3.0905 21.2405 3.0905 20.2608V12L17.8422 13.9056Z" fill="#FF9C00"/>
 <path d="M3.0905 12L17.8422 10.0943C18.7291 10.6111 18.7291 11.8888 17.8422 12.4056L3.0905 14.3113V12Z" fill="#FF3A44"/>
@@ -258,7 +259,7 @@ Manage your grocery store directly from your Windows PC or mobile. Handle orders
 </svg>
 <div class="text-left flex flex-col justify-center">
 <span class="text-[9px] uppercase font-semibold leading-none mb-0.5 text-amber-400">COMING SOON ON</span>
-<span class="text-[15px] font-semibold leading-none font-sans tracking-tight">Google Play</span>
+<span class="text-[14px] font-semibold leading-none font-sans tracking-tight">Google Play</span>
 </div>
 </a>
 </div>
@@ -280,56 +281,56 @@ Note: If Windows SmartScreen appears on first launch, click <span class="text-sl
 </section>
 
 <!-- Why Choose Us Section -->
-<section class="py-24 bg-slate-900 border-t border-slate-800">
+<section class="py-16 bg-slate-900 border-t border-slate-800">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-16">
-<h2 class="text-3xl md:text-4xl font-bold text-white">Why Choose Etoile tredas</h2>
+<div class="text-center mb-10">
+<h2 class="text-2xl md:text-3xl font-bold text-white">Why Choose Etoile tredas</h2>
 </div>
 
-<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 <!-- Feature 1 -->
 <div class="text-center px-4">
-<div class="w-16 h-16 bg-indigo-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-indigo-400 border border-indigo-500/20">
-<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+<div class="w-14 h-14 bg-indigo-500/10 rounded-2xl flex items-center justify-center mx-auto mb-4 text-indigo-400 border border-indigo-500/20">
+<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
 </div>
-<h3 class="text-xl font-bold text-white mb-3">Tailored to Any Field</h3>
-<p class="text-slate-400">No matter your business domain, we build custom apps, websites, and software matched precisely to your requirements.</p>
+<h3 class="text-lg font-bold text-white mb-2">Tailored to Any Field</h3>
+<p class="text-sm text-slate-400">No matter your business domain, we build custom apps, websites, and software matched precisely to your requirements.</p>
 </div>
 <!-- Feature 2 -->
 <div class="text-center px-4">
-<div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-blue-400 border border-blue-500/20">
-<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+<div class="w-14 h-14 bg-blue-500/10 rounded-2xl flex items-center justify-center mx-auto mb-4 text-blue-400 border border-blue-500/20">
+<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
 </div>
-<h3 class="text-xl font-bold text-white mb-3">Fast &amp; Scalable Cloud Sync</h3>
-<p class="text-slate-400">Modern cloud infrastructure and secure APIs ensure smooth real-time performance as your users and business grow.</p>
+<h3 class="text-lg font-bold text-white mb-2">Fast &amp; Scalable Cloud Sync</h3>
+<p class="text-sm text-slate-400">Modern cloud infrastructure and secure APIs ensure smooth real-time performance as your users and business grow.</p>
 </div>
 <!-- Feature 3 -->
 <div class="text-center px-4">
-<div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-purple-400 border border-purple-500/20">
-<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+<div class="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center mx-auto mb-4 text-purple-400 border border-purple-500/20">
+<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
 </div>
-<h3 class="text-xl font-bold text-white mb-3">User-Friendly Design</h3>
-<p class="text-slate-400">Clean, intuitive interfaces across mobile, web, and desktop so your customers and team can start using them right away.</p>
+<h3 class="text-lg font-bold text-white mb-2">User-Friendly Design</h3>
+<p class="text-sm text-slate-400">Clean, intuitive interfaces across mobile, web, and desktop so your customers and team can start using them right away.</p>
 </div>
 </div>
 </div>
 </section>
 
 <!-- Professional Footer -->
-<footer id="contact" class="bg-black py-16 border-t border-slate-800">
+<footer id="contact" class="bg-black py-12 border-t border-slate-800">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-8">
 <!-- Brand Col -->
 <div class="md:col-span-2">
-<span class="font-extrabold text-2xl tracking-tight text-white mb-4 block">Etoile tredas</span>
-<p class="text-slate-400 mb-6 max-w-sm">Full-service mobile app, website, and desktop software development for businesses across every industry.</p>
-<div class="space-y-2.5 text-slate-300">
+<span class="font-extrabold text-xl tracking-tight text-white mb-3 block">Etoile tredas</span>
+<p class="text-sm text-slate-400 mb-5 max-w-sm">Full-service mobile app, website, and desktop software development for businesses across every industry.</p>
+<div class="space-y-2 text-sm text-slate-300">
 <div class="flex items-center">
-<svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+<svg class="w-4 h-4 mr-2.5 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
 <a href="mailto:etoiletredas@gmail.com" class="hover:text-white transition-colors">etoiletredas@gmail.com</a>
 </div>
 <div class="flex items-center">
-<svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"></path></svg>
+<svg class="w-4 h-4 mr-2.5 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"></path></svg>
 <a href="https://etoiletredas-arch.github.io/Etoiletredas/#home" class="hover:text-white transition-colors">etoiletredas-arch.github.io/Etoiletredas</a>
 </div>
 </div>
@@ -337,8 +338,8 @@ Note: If Windows SmartScreen appears on first launch, click <span class="text-sl
 
 <!-- Quick Links -->
 <div>
-<h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Quick Links</h4>
-<ul class="space-y-3">
+<h4 class="text-white font-semibold mb-4 uppercase tracking-wider text-xs">Quick Links</h4>
+<ul class="space-y-2 text-sm">
 <li><a href="#home" class="text-slate-400 hover:text-white transition-colors">Home</a></li>
 <li><a href="#about" class="text-slate-400 hover:text-white transition-colors">About Us</a></li>
 <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">Services</a></li>
@@ -349,8 +350,8 @@ Note: If Windows SmartScreen appears on first launch, click <span class="text-sl
 
 <!-- Legal -->
 <div>
-<h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Legal</h4>
-<ul class="space-y-3">
+<h4 class="text-white font-semibold mb-4 uppercase tracking-wider text-xs">Legal</h4>
+<ul class="space-y-2 text-sm">
 <li><a href="privacy.html" class="text-slate-400 hover:text-white transition-colors">Privacy Policy</a></li>
 <li><a href="terms.html" class="text-slate-400 hover:text-white transition-colors">Terms &amp; Conditions</a></li>
 <li><a href="refund.html" class="text-slate-400 hover:text-white transition-colors">Refund Policy</a></li>
@@ -359,7 +360,7 @@ Note: If Windows SmartScreen appears on first launch, click <span class="text-sl
 </div>
 
 <!-- Copyright -->
-<div class="pt-8 border-t border-slate-800 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
+<div class="pt-6 border-t border-slate-800 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
 <p>&copy; 2027 Etoile tredas. All rights reserved.</p>
 <p class="mt-2 md:mt-0">Designed &amp; Developed by MR Hassan Power BY Etoile tredas.</p>
 </div>
